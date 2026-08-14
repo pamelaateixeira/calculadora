@@ -1,0 +1,26 @@
+{
+  "name": "atividade-mathjs",
+  "version": "1.0.0",
+  "description": "Calculadora matemática desenvolvida em TypeScript utilizando Math.js",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "typescript",
+    "node",
+    "mathjs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mathjs": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
